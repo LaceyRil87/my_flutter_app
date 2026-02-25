@@ -1,17 +1,16 @@
-# my_app
+# My Flutter App
 
-A new Flutter project.
+This is my first Flutter application built while learning mobile development.
 
-## Getting Started
+## Features
+- Custom theme color updates
+- Modified AppBar styling
+- Custom FloatingActionButton icon and color
+- State management using setState
 
-This project is a starting point for a Flutter application.
+## Tech Stack
+- Flutter
+- Dart
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Purpose
+This project documents my hands-on learning process as I transition deeper into software and mobile development.
